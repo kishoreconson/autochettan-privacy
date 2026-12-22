@@ -1,0 +1,64 @@
+{
+  "tagline": "Park, drive and ride across Kerala",
+  "intro": {
+    "title": "Hop in, Chettan is waiting",
+    "paragraphs": [
+      "Auto Chettan is a Kerala road trip in your pocket. You are the auto driver, and every town on the map has a traffic jam only you can sort out. Slide the cars, buses and scooters out of the way, clear a path, and drive on to the next place.",
+      "Along the road you will find a little bit of Kerala in everything: Bekal Fort, Wayanad, Munnar, Trivandrum, a cup of chai at every stop, and a postcard and a fun fact from each town you finish.",
+      "It is free to play, it works offline, and it is made for everyone, from kids to grandparents. Quick puzzles for a short break, a new quiz every day, and an endless drive for when you just want to go."
+    ]
+  },
+  "cta": {
+    "title": "Ready for the ride?",
+    "text": "Start with one puzzle. It takes a minute, and you may not stop at one."
+  },
+  "playStore": {
+    "url": "https://play.google.com/store/apps/details?id=com.theconson.autochettan",
+    "label": "Coming soon to Google Play"
+  },
+  "waitlist": {
+    "formAction": "https://docs.google.com/forms/d/e/1FAIpQLSdlirNj6XtEpwiNhLN0dgiXHZs89bgIdZ-DnUuAm4n3IUERlw/formResponse",
+    "entryId": "entry.845104692"
+  },
+  "screenshots": [
+    {
+      "src": "img/shot-menu.png",
+      "alt": "The Auto Chettan main menu"
+    },
+    {
+      "src": "img/shot-puzzle.png",
+      "alt": "A parking puzzle board"
+    },
+    {
+      "src": "img/shot-map.png",
+      "alt": "The Town Rides map"
+    },
+    {
+      "src": "img/shot-drive.png",
+      "alt": "Free Drive on a Kerala road"
+    }
+  ],
+  "features": [
+    {
+      "title": "Parking puzzles",
+      "text": "Slide the vehicles aside and get your auto out, town by town across Kerala."
+    },
+    {
+      "title": "Daily Kerala Quiz",
+      "text": "A new quick question every day about Kerala's places, food and culture."
+    },
+    {
+      "title": "Town Rides",
+      "text": "Ride a route through a town and pick up its sights along the way."
+    },
+    {
+      "title": "Free Drive",
+      "text": "An endless road trip: dodge traffic, collect chai and beat your best."
+    }
+  ],
+  "more": [
+    {
+      "title": "More towns, a short video and news will appear here."
+    }
+  ]
+}
