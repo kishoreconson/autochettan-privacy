@@ -1,0 +1,23 @@
+{
+  "tagline": "Park, drive and ride across Kerala",
+  "playStore": { "url": "", "label": "Coming soon to Google Play" },
+  "waitlist": {
+    "formAction": "https://docs.google.com/forms/d/e/FORM_ID_HERE/formResponse",
+    "entryId": "entry.0000000000"
+  },
+  "screenshots": [
+    { "src": "img/shot-menu.png", "alt": "The Auto Chettan main menu" },
+    { "src": "img/shot-puzzle.png", "alt": "A parking puzzle board" },
+    { "src": "img/shot-map.png", "alt": "The Town Rides map" },
+    { "src": "img/shot-drive.png", "alt": "Free Drive on a Kerala road" }
+  ],
+  "features": [
+    { "title": "Parking puzzles", "text": "Slide the vehicles aside and get your auto out, town by town across Kerala." },
+    { "title": "Daily Kerala Quiz", "text": "A new quick question every day about Kerala's places, food and culture." },
+    { "title": "Town Rides", "text": "Ride a route through a town and pick up its sights along the way." },
+    { "title": "Free Drive", "text": "An endless road trip: dodge traffic, collect chai and beat your best." }
+  ],
+  "more": [
+    { "title": "More towns, a short video and news will appear here." }
+  ]
+}
