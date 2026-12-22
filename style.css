@@ -34,3 +34,8 @@ footer { text-align:center; padding:8px 20px 36px; color:#555; font-size:.95rem;
 .close { position:absolute; top:6px; right:10px; border:0; background:none; font-size:2rem; line-height:1; cursor:pointer; }
 .error { color:#B3261E; margin:0 0 8px; }
 .fine { font-size:.85rem; color:#555; margin:12px 0 0; }
+.intro { max-width:680px; margin-left:auto; margin-right:auto; }
+.intro h2 { color:var(--green); }
+.cta { background:var(--cream); border:3px solid var(--ink); border-radius:18px; padding:24px 16px 28px; box-shadow:0 6px 0 var(--ink); }
+.cta p { margin:0 0 18px; }
+.cta h2 { margin-bottom:6px; }

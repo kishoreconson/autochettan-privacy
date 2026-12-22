@@ -6,9 +6,14 @@
   try { c = await (await fetch('content.json')).json(); } catch (e) { return; }
 
   $('tagline').textContent = c.tagline;
-  const play = $('play-btn');
-  if (c.playStore.url) { play.href = c.playStore.url; }
-  else { play.textContent = c.playStore.label; play.classList.add('soon'); play.removeAttribute('href'); }
+  document.querySelectorAll('.play-btn').forEach((play) => {
+    if (c.playStore.url) { play.href = c.playStore.url; }
+    else { play.textContent = c.playStore.label; play.classList.add('soon'); play.removeAttribute('href'); }
+  });
+  $('intro-title').textContent = c.intro.title;
+  c.intro.paragraphs.forEach((t) => $('intro').append(make('p', '', esc(t))));
+  $('cta-title').textContent = c.cta.title;
+  $('cta-text').textContent = c.cta.text;
   c.screenshots.forEach((s) => { const i = make('img'); i.src = s.src; i.alt = s.alt; i.loading = 'lazy'; $('shots').append(i); });
   c.features.forEach((f) => $('features').append(make('div', 'card', `<h3>${esc(f.title)}</h3><p>${esc(f.text)}</p>`)));
   c.more.forEach((f) => $('more').append(make('div', 'card empty', `<p>${esc(f.title)}</p>`)));
@@ -16,7 +21,7 @@
   const modal = $('modal'), form = $('form'), email = $('email');
   const open = () => { modal.hidden = false; email.focus(); };
   const close = () => { modal.hidden = true; };
-  $('ios-btn').addEventListener('click', open);
+  document.querySelectorAll('.ios-btn').forEach((b) => b.addEventListener('click', open));
   $('m-close').addEventListener('click', close);
   modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
